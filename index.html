@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#ffffff">
+<title>Hakiba</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header" aria-label="Hakiba header"></header>
+<main id="main" tabindex="-1">
+<section id="hero" class="section hero" aria-labelledby="hero-title">
+<div class="hero-bg" aria-hidden="true"></div>
+<header class="main-header" aria-label="Primary navigation">
+  <nav class="main-nav" aria-label="Main">
+    <button class="menu-toggle" aria-label="Open menu" aria-controls="primary-menu" aria-expanded="false">☰</button>
+    <ul class="nav-list" id="primary-menu">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#styles" class="nav-link">Shop</a></li>
+      <li><a href="#signature" class="nav-link">Signature</a></li>
+      <li><a href="#reviews" class="nav-link">Reviews</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-overlay" aria-hidden="true"></div>
+  </nav>
+</header>
+<div class="hero-inner reveal">
+<h1 id="hero-title" class="brand hero-title">Hakiba</h1>
+<p class="subtitle hero-subtitle">Wear the Craft, Feel the Style.</p>
+</div>
+</section>
+<section id="about" class="section about" aria-labelledby="about-title">
+<h2 id="about-title" class="section-title" style="color:#000000 !important; font-weight:700;">About Us</h2>
+<div class="about-bg" aria-hidden="true"></div>
+<div class="about-panel reveal" role="region" aria-label="About Hakiba highlights">
+  <div class="about-block">
+    <h3>Handcrafted in Morocco</h3>
+    <p>Each bag is meticulously handmade by Moroccan artisans, blending tradition and ancestral craftsmanship to create truly unique pieces.</p>
+  </div>
+  <div class="about-block">
+    <h3>Designed with Purpose</h3>
+    <p>Every detail is thoughtfully crafted to combine style and functionality, offering a bag that is both elegant and practical for your daily life.</p>
+  </div>
+  <div class="about-block">
+    <h3>Made to Elevate Your Everyday</h3>
+    <p>These bags turn ordinary moments into refined experiences, adding a touch of sophistication to every day.</p>
+  </div>
+</div>
+</section>
+<section id="styles" class="section styles" aria-labelledby="styles-title">
+<div class="section-head">
+<h2 id="styles-title">Shop by Style.</h2>
+</div>
+<div class="carousel" role="region" aria-label="Shop by Style carousel">
+<button class="carousel-btn prev" aria-label="Previous styles" data-target="#styles-carousel">
+<span aria-hidden="true">◄</span>
+</button>
+<div id="styles-carousel" class="carousel-track" role="listbox" aria-orientation="horizontal" tabindex="0">
+<a class="carousel-item" href="#" role="option" aria-label="New in">
+<figure class="block-img">
+<img src="assets/shop-new.jpg" alt="New in" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'800\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23f2f2f2\'/%3E%3C/svg%3E'">
+<figcaption class="block-meta">
+<span class="block-label">New in</span>
+<span class="block-arrow">➜</span>
+</figcaption>
+</figure>
+</a>
+<a class="carousel-item" href="#" role="option" aria-label="Bestsellers">
+<figure class="block-img">
+<img src="assets/shop-bestsellers.jpg" alt="Bestsellers" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'800\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23f2f2f2\'/%3E%3C/svg%3E'">
+<figcaption class="block-meta">
+<span class="block-label">Bestsellers</span>
+<span class="block-arrow">➜</span>
+</figcaption>
+</figure>
+</a>
+<a class="carousel-item" href="#" role="option" aria-label="Handbags">
+<figure class="block-img">
+<img src="assets/shop-handbags.jpg" alt="Handbags" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'800\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23f2f2f2\'/%3E%3C/svg%3E'">
+<figcaption class="block-meta">
+<span class="block-label">Handbags</span>
+<span class="block-arrow">➜</span>
+</figcaption>
+</figure>
+</a>
+<a class="carousel-item" href="#" role="option" aria-label="Backpack">
+<figure class="block-img">
+<img src="assets/shop-backpack.jpg" alt="Backpack" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'800\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23f2f2f2\'/%3E%3C/svg%3E'">
+<figcaption class="block-meta">
+<span class="block-label">Backpack</span>
+<span class="block-arrow">➜</span>
+</figcaption>
+</figure>
+</a>
+</div>
+<button class="carousel-btn next" aria-label="Next styles" data-target="#styles-carousel">
+<span aria-hidden="true">►</span>
+</button>
+</div>
+</section>
+<section id="signature" class="section signature" aria-labelledby="signature-title">
+<h2 id="signature-title" class="section-title">Signature Piece.</h2>
+<div class="signature-grid reveal">
+<div class="signature-media">
+<img class="signature-img" src="assets/signature-piece.jpg" alt="Signature product" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'900\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23f2f2f2\'/%3E%3C/svg%3E'">
+</div>
+<div class="signature-content">
+<h3>Signature Hakiba Piece</h3>
+<p>A timeless icon refined with artisanal precision and graceful proportions.</p>
+<button class="btn">Discover</button>
+</div>
+</div>
+</section>
+<section id="craft" class="section craft" aria-labelledby="craft-title">
+<h2 id="craft-title" class="section-title">The Craft Behind Hakiba.</h2>
+<div class="craft-grid reveal" role="list">
+<a class="craft-card" href="#" role="listitem" aria-label="Material">
+<div class="card-media">
+<img src="assets/material.jpg" alt="Material" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'640\' height=\'480\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23f2f2f2\'/%3E%3C/svg%3E'">
+<div class="card-title">Material</div>
+<div class="card-desc">Premium leathers and textures selected for durability.</div>
+</div>
+</a>
+<a class="craft-card" href="#" role="listitem" aria-label="Artisans">
+<div class="card-media">
+<img src="assets/artisans.jpg" alt="Artisans" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'640\' height=\'480\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23f2f2f2\'/%3E%3C/svg%3E'">
+<div class="card-title">Artisans</div>
+<div class="card-desc">Skilled hands shaping every stitch with care.</div>
+</div>
+</a>
+<a class="craft-card" href="#" role="listitem" aria-label="Process">
+<div class="card-media">
+<img src="assets/process.jpg" alt="Process" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'640\' height=\'480\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23f2f2f2\'/%3E%3C/svg%3E'">
+<div class="card-title">Process</div>
+<div class="card-desc">Thoughtful steps that define the Hakiba experience.</div>
+</div>
+</a>
+</div>
+</section>
+<section id="reviews" class="section reviews" aria-labelledby="reviews-title">
+<div class="section-head">
+<h3 class="kicker">Top Reviews</h3>
+<h2 id="reviews-title">Real People, Real Love</h2>
+</div>
+<div class="carousel-container" aria-label="Customer reviews">
+  <div class="carousel-track" tabindex="0" aria-orientation="horizontal">
+    <div class="review-card">
+      <div class="review-stars" aria-label="Rated 5 out of 5">★★★★★</div>
+      <p class="review-text">Elegant and sturdy. I reach for it every day.</p>
+      <div class="review-meta">
+        <span class="review-name">Sarah.Z</span>
+        <span class="verified" aria-label="Verified Buyer">✓</span>
+      </div>
+      <div class="product-mini">
+        <img src="assets/review-product-1.jpg" alt="Product" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'120\' height=\'120\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23f2f2f2\'/%3E%3C/svg%3E'">
+        <div class="product-info">
+          <span class="product-name">Hakiba Tote</span>
+          <span class="product-price">$0</span>
+        </div>
+        <a href="#" class="mini-arrow" aria-label="View product">➜</a>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars" aria-label="Rated 5 out of 5">★★★★★</div>
+      <p class="review-text">Craft that feels special. Compliments keep coming.</p>
+      <div class="review-meta">
+        <span class="review-name">Amine.K</span>
+        <span class="verified" aria-label="Verified Buyer">✓</span>
+      </div>
+      <div class="product-mini">
+        <img src="assets/review-product-2.jpg" alt="Product" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'120\' height=\'120\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23f2f2f2\'/%3E%3C/svg%3E'">
+        <div class="product-info">
+          <span class="product-name">City Crossbody</span>
+          <span class="product-price">$0</span>
+        </div>
+        <a href="#" class="mini-arrow" aria-label="View product">➜</a>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars" aria-label="Rated 4 out of 5">★★★★☆</div>
+      <p class="review-text">Minimal yet practical. Perfect for travel.</p>
+      <div class="review-meta">
+        <span class="review-name">Leila.M</span>
+        <span class="verified" aria-label="Verified Buyer">✓</span>
+      </div>
+      <div class="product-mini">
+        <img src="assets/review-product-3.jpg" alt="Product" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'120\' height=\'120\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23f2f2f2\'/%3E%3C/svg%3E'">
+        <div class="product-info">
+          <span class="product-name">Traveler Backpack</span>
+          <span class="product-price">$0</span>
+        </div>
+        <a href="#" class="mini-arrow" aria-label="View product">➜</a>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars" aria-label="Rated 5 out of 5">★★★★★</div>
+      <p class="review-text">Lightweight luxury with flawless finishes.</p>
+      <div class="review-meta">
+        <span class="review-name">Youssef.R</span>
+        <span class="verified" aria-label="Verified Buyer">✓</span>
+      </div>
+      <div class="product-mini">
+        <img src="assets/review-product-4.jpg" alt="Product" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'120\' height=\'120\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23f2f2f2\'/%3E%3C/svg%3E'">
+        <div class="product-info">
+          <span class="product-name">Signature Satchel</span>
+          <span class="product-price">$0</span>
+        </div>
+        <a href="#" class="mini-arrow" aria-label="View product">➜</a>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-prev" aria-label="Previous reviews">←</button>
+  <button class="carousel-next" aria-label="Next reviews">→</button>
+  <div class="carousel-dots" role="tablist" aria-label="Review slider indicators"></div>
+</div>
+</section>
+<section class="newsletter-section">
+  <div class="newsletter-overlay"></div>
+  <div class="newsletter-content">
+    <h2 class="newsletter-title">Join the Hakiba Circle</h2>
+    <p class="newsletter-subtitle">Be the first to discover new arrivals and exclusive drops.</p>
+    <form class="newsletter-form">
+      <input type="email" class="newsletter-input" placeholder="Enter email or phone" inputmode="email" autocomplete="email">
+      <button type="submit" class="newsletter-button">Join</button>
+    </form>
+  </div>
+</section>
+<section id="contact" class="section contact contact-section" aria-labelledby="contact-title">
+<div class="contact-bg" aria-hidden="true"></div>
+<div class="contact-inner contact-content reveal">
+<div class="contact-head">
+<h2 id="contact-title">Get In Touch</h2>
+<p class="contact-sub">We’re here to answer your questions and help you find your perfect Hakiba piece.</p>
+</div>
+<div class="contact-grid contact-container">
+<div class="contact-details" role="region" aria-label="Contact details">
+<div class="detail-block contact-item">
+  <div class="contact-icon">📍</div>
+  <div class="contact-text">
+    <h3>Location</h3>
+    <p>Kenitra, Morocco</p>
+  </div>
+</div>
+<div class="detail-block contact-item">
+  <div class="contact-icon">✉️</div>
+  <div class="contact-text">
+    <h3>Email</h3>
+    <p><a href="mailto:info@hakiba.example">info@hakiba.example</a></p>
+  </div>
+</div>
+<div class="detail-block contact-item">
+  <div class="contact-icon">📷</div>
+  <div class="contact-text">
+    <h3>Instagram</h3>
+    <p><a href="https://www.instagram.com/hakiba_brand" target="_blank" rel="noopener">@hakiba_brand</a></p>
+  </div>
+</div>
+<div class="detail-block contact-item">
+  <div class="contact-icon">☎︎</div>
+  <div class="contact-text">
+    <h3>Phone</h3>
+    <p><a href="tel:+212600000000">+212 600 000 000</a></p>
+  </div>
+</div>
+</div>
+<form class="contact-form" aria-label="Contact form" novalidate>
+<label class="sr" for="name">Name</label>
+<input id="name" class="form-input" name="name" type="text" placeholder="Name" required>
+<label class="sr" for="email">Email</label>
+<input id="email" class="form-input" name="email" type="email" placeholder="Email" required>
+<label class="sr" for="message">Your Message</label>
+<textarea id="message" class="form-input" name="message" placeholder="Your Message" rows="4" required></textarea>
+<button class="btn" type="submit">Send Message</button>
+<div class="form-status" role="status" aria-live="polite"></div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<script src="script.js" defer></script>
+</body>
+</html>
